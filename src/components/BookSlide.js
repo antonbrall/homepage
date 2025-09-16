@@ -24,7 +24,7 @@ const BookSlide = ({
         <h1 className={heading}>{bookTitle}</h1>
         {bookAuthor && <p>Autor: {bookAuthor}</p>}
         {isbn && <p>ISBN: {isbn}</p>}
-        <a href={bookLink}>Mehr erfahren oder Buch kaufen</a>
+        <a href={bookLink}>Mehr erfahren</a>
         {children}
       </div>
     </div>
